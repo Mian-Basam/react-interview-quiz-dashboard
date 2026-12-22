@@ -12,6 +12,7 @@
 ## Table of Contents
 
 - [Overview](#overview)
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
 - [Quick Start](#quick-start)
@@ -27,6 +28,15 @@
 ## Overview
 
 This project is a **frontend interview practice tool** and a reference for **splitting React logic into reusable custom hooks**. Fetching, timing, navigation, answers and auto-save each live in their own hook. Components stay small and presentational.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/quiz.png" alt="React interview quiz dashboard with filters, timer and multiple-choice question" width="100%"><br><sub>Quiz screen: filters, timer, progress and options</sub></td>
+    <td width="50%" align="center"><img src="screenshots/result.png" alt="React quiz result screen showing final score" width="100%"><br><sub>Result screen with final score</sub></td>
+  </tr>
+</table>
 
 ## Features
 
