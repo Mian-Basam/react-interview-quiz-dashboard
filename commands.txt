@@ -1,0 +1,21 @@
+mkdir -p src/components src/hooks src/services
+
+touch src/components/Sidebar.jsx
+touch src/components/QuestionCard.jsx
+touch src/components/AnswerEditor.jsx
+touch src/components/Timer.jsx
+touch src/components/ProgressPanel.jsx
+
+touch src/hooks/useFetch.js
+touch src/hooks/useTimer.js
+touch src/hooks/useAnswers.js
+touch src/hooks/useAutoSave.js
+touch src/hooks/useInterviewSession.js
+
+touch src/services/questionsApi.js
+
+
+mkdir -p src/components src/hooks src/services && \
+touch src/components/{Sidebar.jsx,QuestionCard.jsx,AnswerEditor.jsx,Timer.jsx,ProgressPanel.jsx} && \
+touch src/hooks/{useFetch.js,useTimer.js,useAnswers.js,useAutoSave.js,useInterviewSession.js} && \
+touch src/services/questionsApi.js src/App.css src/index.css
